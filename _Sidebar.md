@@ -2,4 +2,4 @@
 
 ## 2. [Quienes somos](about) 
 
-## 3. footer
+## 3. [Instalaciones](instalaciones ) 
