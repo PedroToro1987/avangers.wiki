@@ -1,5 +1,5 @@
-# [Home](home)
+## 1. [Inicio](home)
 
-## Body
+## 2. [Quienes somos](about) 
 
-### footer
+## 3. footer
